@@ -113,5 +113,77 @@
   </footer>
 
   <script src="script.js"></script>
+  <!-- ROADMAP SECTION -->
+<section id="roadmap" class="section dark-bg">
+  <h2 class="section-title">// <span>ETHICAL HACKING ROADMAP</span></h2>
+  <p style="color:#aaa; margin-bottom:30px; font-size:0.9rem;">Click on any step to see what to learn, tools & practice labs</p>
+
+  <div class="cards">
+    <div class="card" onclick="openRoadmap(1)">
+      <span>01</span>
+      <h3>Computer Fundamentals</h3>
+      <p>Hardware, software, OS basics</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(2)">
+      <span>02</span>
+      <h3>Networking Basics</h3>
+      <p>IP, DNS, TCP/IP, Ports, HTTP</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(3)">
+      <span>03</span>
+      <h3>Operating Systems</h3>
+      <p>Linux (Kali) & Windows CLI</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(4)">
+      <span>04</span>
+      <h3>Programming</h3>
+      <p>Python scripting & automation</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(5)">
+      <span>05</span>
+      <h3>Web Technologies</h3>
+      <p>HTML, JS, APIs, Databases</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(6)">
+      <span>06</span>
+      <h3>Cybersecurity Core</h3>
+      <p>CIA Triad, OWASP Top 10</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(7)">
+      <span>07</span>
+      <h3>Hands-on Practice</h3>
+      <p>TryHackMe, Hack The Box, CTFs</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+
+    <div class="card" onclick="openRoadmap(8)">
+      <span>08</span>
+      <h3>Build & Grow</h3>
+      <p>Reports, Bug Bounty, Cloud</p>
+      <div class="card-btn">View Details →</div>
+    </div>
+  </div>
+</section>
+
+<!-- POPUP MODAL (Roadmap Details) -->
+<div id="roadmapModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeRoadmap()">✕</span>
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+  </div>
+</div>
 </body>
 </html>
