@@ -297,6 +297,7 @@ body::after {
   text-align: left;
   transition: 0.3s;
   position: relative;
+  cursor: pointer;
 }
 
 .card span {
@@ -321,6 +322,20 @@ body::after {
   border-color: #ff1744;
   box-shadow: 0 0 20px rgba(255, 23, 68, 0.3);
   transform: translateY(-4px);
+}
+
+.card-btn {
+  margin-top: 12px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.8rem;
+  color: #ff1744;
+  opacity: 0.85;
+  transition: 0.2s;
+}
+
+.card:hover .card-btn {
+  opacity: 1;
+  text-shadow: 0 0 8px #ff1744;
 }
 
 /* RESOURCES */
@@ -410,89 +425,69 @@ footer {
   margin-top: 5px;
 }
 
-@media (max-width: 768px) {
-  .navbar { flex-direction: column; gap: 10px; padding: 12px; }
-  .nav-links { gap: 15px; flex-wrap: wrap; justify-content: center; }
-  .glitch { font-size: 1.6rem; }
-  .terminal-body { padding: 15px; }
-}
-/* CARD BUTTON */
-.card {
-  cursor: pointer;
-}
-
-.card-btn {
-  margin-top: 12px;
-  font-family: 'Fira Code', monospace;
-  font-size: 0.8rem;
-  color: #ff1744;
-  opacity: 0.8;
-}
-
-.card:hover .card-btn {
-  opacity: 1;
-  text-shadow: 0 0 8px #ff1744;
-}
-
-/* MODAL POPUP */
+/* MODAL POPUP (ROADMAP DETAILS) */
 .modal {
   display: none;
   position: fixed;
-  z-index: 999;
+  z-index: 9999;
   left: 0;
   top: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(5px);
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(6px);
 }
 
 .modal.active {
-  display: flex;
+  display: flex !important;
   justify-content: center;
   align-items: center;
 }
 
 .modal-content {
   background: #0d0d0d;
-  border: 1px solid #d32f2f;
-  box-shadow: 0 0 30px rgba(211, 47, 47, 0.5);
-  border-radius: 10px;
-  padding: 30px;
-  max-width: 600px;
-  width: 90%;
+  border: 1px solid #ff1744;
+  box-shadow: 0 0 35px rgba(255, 23, 68, 0.6);
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 620px;
+  width: 92%;
   max-height: 85vh;
   overflow-y: auto;
   position: relative;
-  animation: modalPop 0.3s ease;
+  animation: popIn 0.25s ease-out;
 }
 
-@keyframes modalPop {
+@keyframes popIn {
   from { transform: scale(0.85); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
 }
 
 .close-btn {
   position: absolute;
-  top: 15px;
-  right: 20px;
+  top: 12px;
+  right: 18px;
   color: #ff1744;
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   cursor: pointer;
   font-weight: bold;
+  line-height: 1;
 }
 
 .modal-content h2 {
   font-family: 'Montserrat', sans-serif;
   color: #ff1744;
   margin-bottom: 15px;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
+  border-bottom: 1px solid #222;
+  padding-bottom: 10px;
 }
 
 .modal-content h3 {
   color: #fff;
-  margin: 15px 0 8px;
+  margin: 16px 0 8px;
   font-size: 1rem;
+  font-family: 'Fira Code', monospace;
 }
 
 .modal-content ul {
@@ -508,5 +503,13 @@ footer {
 .modal-content p {
   color: #bbb;
   font-size: 0.9rem;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; gap: 10px; padding: 12px; }
+  .nav-links { gap: 15px; flex-wrap: wrap; justify-content: center; }
+  .glitch { font-size: 1.6rem; }
+  .terminal-body { padding: 15px; }
 }
