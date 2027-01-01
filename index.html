@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AmitXploit // Explore. Learn. Secure.</title>
+  <meta name="description" content="AmitXploit — Learn Ethical Hacking from Zero in Hinglish. Explore, Learn, Secure.">
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
@@ -38,7 +39,7 @@
       </div>
       <div class="terminal-body">
         <p><span class="prompt">root@amitxploit:~$</span> whoami</p>
-        <p class="output">Amit // Ethical Hacker & Cybersecurity Trainer</p>
+        <p class="output">Amit // Ethical Hacker &amp; Cybersecurity Trainer</p>
         <p><span class="prompt">root@amitxploit:~$</span> cat mission.txt</p>
         <h1 class="glitch" data-text="EXPLORE. LEARN. SECURE.">EXPLORE. LEARN. SECURE.</h1>
         <p class="hero-sub">Zero se Ethical Hacking seekho—bina dar ke, bilkul legal aur practical tarike se. <span class="cursor">_</span></p>
@@ -46,10 +47,10 @@
     </div>
 
     <div class="hero-buttons">
-      <a href="https://youtube.com/@amitxploit" target="_blank" class="btn btn-red">▶ YouTube</a>
-      <a href="https://www.linkedin.com/in/amit-kumar-817210425" target="_blank" class="btn btn-linkedin">💼 LinkedIn</a>
-      <a href="https://github.com/amitxploit" target="_blank" class="btn btn-outline">🐙 GitHub</a>
-      <a href="https://t.me/apexeagle401" target="_blank" class="btn btn-outline">✈ Telegram</a>
+      <a href="https://youtube.com/@amitxploit" target="_blank" rel="noopener" class="btn btn-red">▶ YouTube</a>
+      <a href="https://www.linkedin.com/in/amit-kumar-817210425" target="_blank" rel="noopener" class="btn btn-linkedin">💼 LinkedIn</a>
+      <a href="https://github.com/amitxploit" target="_blank" rel="noopener" class="btn btn-outline">🐙 GitHub</a>
+      <a href="https://t.me/apexeagle401" target="_blank" rel="noopener" class="btn btn-outline">✈ Telegram</a>
     </div>
   </section>
 
@@ -59,24 +60,73 @@
     <div class="info-box">
       <p><strong>USER:</strong> Amit Kumar</p>
       <p><strong>HANDLE:</strong> AmitXploit</p>
-      <p><strong>ROLE:</strong> Aspiring Ethical Hacker & Developer</p>
-      <p><strong>MISSION:</strong> Train beginners to think like a hacker & defend like a guardian.</p>
-      <p class="disclaimer-box">⚠️ All demos & research are for authorized, legal & educational environments only.</p>
+      <p><strong>ROLE:</strong> Aspiring Ethical Hacker &amp; Developer</p>
+      <p><strong>MISSION:</strong> Train beginners to think like a hacker &amp; defend like a guardian.</p>
+      <p class="disclaimer-box">⚠️ All demos &amp; research are for authorized, legal &amp; educational environments only.</p>
     </div>
   </section>
 
-  <!-- ROADMAP SECTION (From Infographic) -->
+  <!-- ROADMAP SECTION (Interactive Cards) -->
   <section id="roadmap" class="section dark-bg">
     <h2 class="section-title">// <span>ETHICAL HACKING ROADMAP</span></h2>
+    <p style="color:#aaa; margin-bottom:30px; font-size:0.9rem;">Click on any step to see topics, tools &amp; practice labs</p>
+
     <div class="cards">
-      <div class="card"><span>01</span><h3>Computer Fundamentals</h3><p>Hardware, software, OS basics</p></div>
-      <div class="card"><span>02</span><h3>Networking Basics</h3><p>IP, DNS, TCP/IP, Ports, HTTP</p></div>
-      <div class="card"><span>03</span><h3>Operating Systems</h3><p>Linux (Kali) & Windows CLI</p></div>
-      <div class="card"><span>04</span><h3>Programming</h3><p>Python scripting & automation</p></div>
-      <div class="card"><span>05</span><h3>Web Technologies</h3><p>HTML, JS, APIs, Databases</p></div>
-      <div class="card"><span>06</span><h3>Cybersecurity Core</h3><p>CIA Triad, OWASP Top 10</p></div>
-      <div class="card"><span>07</span><h3>Hands-on Practice</h3><p>TryHackMe, Hack The Box, CTFs</p></div>
-      <div class="card"><span>08</span><h3>Build & Grow</h3><p>Reports, Bug Bounty, Cloud</p></div>
+      <div class="card" onclick="openRoadmap(1)">
+        <span>01</span>
+        <h3>Computer Fundamentals</h3>
+        <p>Hardware, software, OS basics</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(2)">
+        <span>02</span>
+        <h3>Networking Basics</h3>
+        <p>IP, DNS, TCP/IP, Ports, HTTP</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(3)">
+        <span>03</span>
+        <h3>Operating Systems</h3>
+        <p>Linux (Kali) &amp; Windows CLI</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(4)">
+        <span>04</span>
+        <h3>Programming</h3>
+        <p>Python scripting &amp; automation</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(5)">
+        <span>05</span>
+        <h3>Web Technologies</h3>
+        <p>HTML, JS, APIs, Databases</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(6)">
+        <span>06</span>
+        <h3>Cybersecurity Core</h3>
+        <p>CIA Triad, OWASP Top 10</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(7)">
+        <span>07</span>
+        <h3>Hands-on Practice</h3>
+        <p>TryHackMe, Hack The Box, CTFs</p>
+        <div class="card-btn">View Details →</div>
+      </div>
+
+      <div class="card" onclick="openRoadmap(8)">
+        <span>08</span>
+        <h3>Build &amp; Grow</h3>
+        <p>Reports, Bug Bounty, Cloud</p>
+        <div class="card-btn">View Details →</div>
+      </div>
     </div>
   </section>
 
@@ -84,9 +134,9 @@
   <section id="resources" class="section">
     <h2 class="section-title">// <span>FREE RESOURCES</span></h2>
     <div class="resources-list">
-      <a href="https://github.com/amitxploit/linux-commands-cheatsheet" target="_blank" class="resource-item">📘 Linux Commands Cheat Sheet →</a>
-      <a href="#" class="resource-item">🗺️ Phishing Attack Guide (Coming Soon) →</a>
-      <a href="#" class="resource-item">🛠️ Top Beginner Tools →</a>
+      <a href="https://github.com/amitxploit/linux-commands-cheatsheet" target="_blank" rel="noopener" class="resource-item">📘 Linux Commands Cheat Sheet →</a>
+      <a href="https://github.com/amitxploit" target="_blank" rel="noopener" class="resource-item">🗺️ Ethical Hacking Roadmap (GitHub) →</a>
+      <a href="#" class="resource-item">🛠️ Top Beginner Tools (Coming Soon) →</a>
     </div>
   </section>
 
@@ -94,10 +144,10 @@
   <section id="contact" class="section dark-bg">
     <h2 class="section-title">// <span>CONNECT / NETWORK</span></h2>
     <div class="social-links">
-      <a href="https://youtube.com/@amitxploit" target="_blank" class="social-btn yt">▶ YouTube</a>
-      <a href="https://www.linkedin.com/in/amit-kumar-817210425" target="_blank" class="social-btn li">💼 LinkedIn</a>
-      <a href="https://github.com/amitxploit" target="_blank" class="social-btn gh">🐙 GitHub</a>
-      <a href="https://t.me/apexeagle401" target="_blank" class="social-btn tg">✈ Telegram</a>
+      <a href="https://youtube.com/@amitxploit" target="_blank" rel="noopener" class="social-btn yt">▶ YouTube</a>
+      <a href="https://www.linkedin.com/in/amit-kumar-817210425" target="_blank" rel="noopener" class="social-btn li">💼 LinkedIn</a>
+      <a href="https://github.com/amitxploit" target="_blank" rel="noopener" class="social-btn gh">🐙 GitHub</a>
+      <a href="https://t.me/apexeagle401" target="_blank" rel="noopener" class="social-btn tg">✈ Telegram</a>
       <a href="mailto:apexeagle401@gmail.com" class="social-btn mail">📧 Email</a>
     </div>
   </section>
@@ -105,85 +155,22 @@
   <!-- FOOTER -->
   <footer>
     <div class="footer-logo">
-      <img src="logo.png" alt="Logo" onerror="this.style.display='none'">
+      <img src="logo.png" alt="AmitXploit Logo" onerror="this.style.display='none'">
       <span>AmitXploit</span>
     </div>
     <p>Explore. Learn. Secure. 🦅</p>
-    <p class="disclaimer">Ethical Hacking & Cybersecurity Training • Educational Purposes Only</p>
+    <p class="disclaimer">Ethical Hacking &amp; Cybersecurity Training • Educational Purposes Only</p>
   </footer>
 
+  <!-- POPUP MODAL (Roadmap Details) -->
+  <div id="roadmapModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeRoadmap()">✕</span>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
-  <!-- ROADMAP SECTION -->
-<section id="roadmap" class="section dark-bg">
-  <h2 class="section-title">// <span>ETHICAL HACKING ROADMAP</span></h2>
-  <p style="color:#aaa; margin-bottom:30px; font-size:0.9rem;">Click on any step to see what to learn, tools & practice labs</p>
-
-  <div class="cards">
-    <div class="card" onclick="openRoadmap(1)">
-      <span>01</span>
-      <h3>Computer Fundamentals</h3>
-      <p>Hardware, software, OS basics</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(2)">
-      <span>02</span>
-      <h3>Networking Basics</h3>
-      <p>IP, DNS, TCP/IP, Ports, HTTP</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(3)">
-      <span>03</span>
-      <h3>Operating Systems</h3>
-      <p>Linux (Kali) & Windows CLI</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(4)">
-      <span>04</span>
-      <h3>Programming</h3>
-      <p>Python scripting & automation</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(5)">
-      <span>05</span>
-      <h3>Web Technologies</h3>
-      <p>HTML, JS, APIs, Databases</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(6)">
-      <span>06</span>
-      <h3>Cybersecurity Core</h3>
-      <p>CIA Triad, OWASP Top 10</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(7)">
-      <span>07</span>
-      <h3>Hands-on Practice</h3>
-      <p>TryHackMe, Hack The Box, CTFs</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-
-    <div class="card" onclick="openRoadmap(8)">
-      <span>08</span>
-      <h3>Build & Grow</h3>
-      <p>Reports, Bug Bounty, Cloud</p>
-      <div class="card-btn">View Details →</div>
-    </div>
-  </div>
-</section>
-
-<!-- POPUP MODAL (Roadmap Details) -->
-<div id="roadmapModal" class="modal">
-  <div class="modal-content">
-    <span class="close-btn" onclick="closeRoadmap()">✕</span>
-    <h2 id="modalTitle"></h2>
-    <div id="modalBody"></div>
-  </div>
-</div>
 </body>
 </html>
